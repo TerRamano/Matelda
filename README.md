@@ -6,7 +6,7 @@ Matelda cammina con te dal livello 1 al 10: ti dice cosa fare, la strada e cosa 
 
 - Conosce le mosse di tutte le classi, e ti consiglia solo quelle della tua.
 - Ti spiega le cose quando ti servono: la vita, le armi, la fuga, il Maestro.
-- Ti accompagna in quattro quest facili: la fanciulla, i bambini elfi, l'elfa prigioniera e l'unicorno.
+- Ti accompagna in tre quest facili: la fanciulla, i bambini elfi e l'unicorno.
 
 È una **prima bozza**: se qualcosa non va, o non si capisce, dillo a **Mei** in gioco o sul [Discord](https://tinyurl.com/leudiscord) di LeU.
 
