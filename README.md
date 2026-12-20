@@ -1,2 +1,46 @@
 # Matelda
-Matelda, la guida di Lumen et Umbra: ti accompagna nei primi passi
+
+La guida di **Lumen et Umbra** per chi comincia, dentro [Mudlet](https://www.mudlet.org/).
+
+Matelda cammina con te dal livello 1 al 10: ti dice cosa fare, la strada e cosa scrivere, un passo alla volta.
+
+- Conosce le mosse di tutte le classi, e ti consiglia solo quelle della tua.
+- Ti spiega le cose quando ti servono: la vita, le armi, la fuga, il Maestro.
+- Ti accompagna in quattro quest facili: la fanciulla, i bambini elfi, l'elfa prigioniera e l'unicorno.
+
+È una **prima bozza**: se qualcosa non va, o non si capisce, dillo a **Mei** in gioco o su Discord.
+
+## Installazione
+
+1. Installa [Mudlet](https://www.mudlet.org/download/) e crea un profilo nuovo: indirizzo `new-leu.leu.it`, porta `6000`.
+2. Scarica **[GuideLeU.mpackage](https://github.com/TerRamano/Matelda/releases/latest/download/GuideLeU.mpackage)**.
+3. In Mudlet apri **Package Manager**, premi **Install** e scegli il file.
+4. Entra in gioco: Matelda si presenta da sola.
+
+Le parole gialle e arancioni si cliccano, oppure le scrivi tu.
+
+## Comandi
+
+| Comando | Cosa fa |
+|---|---|
+| `guida inizio` | comincia da qui |
+| `guida` | ripete il passo di adesso |
+| `guida elenco` | le quest |
+| `guida stop` | smette di accompagnarti |
+| `guida aggiorna` | cerca una versione nuova, e la installa |
+
+## Aggiornamenti
+
+Una volta al giorno Matelda guarda su questa pagina se c'è una versione nuova, e te lo dice. Non installa niente finché non lo chiedi tu, e poi riparti dallo stesso passo.
+
+Le novità sono nel [registro delle versioni](CHANGELOG.md).
+
+## Se ti blocchi
+
+Mei può chiedere alla tua guida a che punto sei. La prima volta Matelda ti domanda il permesso: se dici di sì, Mei riceve versione, livello e classe, stanza, passo e ultimo consiglio. Nient'altro.
+
+Cambi idea quando vuoi, con `guida taci` e `guida racconta`.
+
+---
+
+Di Mei Mato, per la comunità di Lumen et Umbra.
