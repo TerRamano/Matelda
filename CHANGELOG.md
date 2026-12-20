@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.1 - 20 dicembre 2026
+
+- Matelda guarda se c'è una versione nuova ogni volta che entri in gioco.
+
 ## 2.8.0 - 20 dicembre 2026
 
 Prima versione pubblica.

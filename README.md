@@ -31,7 +31,7 @@ Le parole gialle e arancioni si cliccano, oppure le scrivi tu.
 
 ## Aggiornamenti
 
-Una volta al giorno Matelda guarda su questa pagina se c'è una versione nuova, e te lo dice. Non installa niente finché non lo chiedi tu, e poi riparti dallo stesso passo.
+Ogni volta che entri in gioco, e poi una volta al giorno, Matelda guarda su questa pagina se c'è una versione nuova, e te lo dice. Non installa niente finché non lo chiedi tu, e poi riparti dallo stesso passo.
 
 Le novità sono nel [registro delle versioni](CHANGELOG.md).
 
