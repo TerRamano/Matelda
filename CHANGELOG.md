@@ -1,5 +1,11 @@
 # Versioni
 
+## 2.8.5 - 20 dicembre 2026
+
+- L'elfa prigioniera esce dalla guida per ora: la strada passa da un posto troppo pericoloso per chi comincia. Tornerà fra le quest dal livello 10 al 20.
+- Fino al livello 10, con qualsiasi guida o senza, se la vita scende sotto il 30% Matelda consiglia di scappare.
+- Tornando al riflesso, se qualcuno ti attacca la guida spiega come prendere i nemici uno alla volta.
+
 ## 2.8.4 - 20 dicembre 2026
 
 - Stesse novità della 2.8.3, ripubblicata con un numero nuovo perché l'aggiornamento arrivi a tutti.
