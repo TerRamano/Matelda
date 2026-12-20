@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.4 - 20 dicembre 2026
+
+- Stesse novità della 2.8.3, ripubblicata con un numero nuovo perché l'aggiornamento arrivi a tutti.
+
 ## 2.8.3 - 20 dicembre 2026
 
 - La spiegazione della stanza usa le parole di quella in cui sei davvero.
