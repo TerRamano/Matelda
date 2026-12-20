@@ -14,8 +14,15 @@ Matelda cammina con te dal livello 1 al 10: ti dice cosa fare, la strada e cosa 
 
 1. Installa [Mudlet](https://www.mudlet.org/download/) e crea un profilo nuovo: indirizzo `new-leu.leu.it`, porta `6000`.
 2. Scarica **[GuideLeU.mpackage](https://github.com/TerRamano/Matelda/releases/latest/download/GuideLeU.mpackage)**.
-3. In Mudlet apri **Package Manager**, premi **Install** e scegli il file.
-4. Entra in gioco: Matelda si presenta da sola.
+3. Entra in gioco, poi premi **Package** nella barra in alto di Mudlet.
+
+   ![Il pulsante Package nella barra in alto di Mudlet](immagini/1-package.png)
+
+4. Premi **Installa da file** in basso, e scegli `GuideLeU.mpackage`.
+
+   ![Il pulsante Installa da file nella finestra Gestione Package](immagini/2-installa-da-file.png)
+
+5. Chiudi la finestra: Matelda si presenta da sola.
 
 Le parole gialle e arancioni si cliccano, oppure le scrivi tu.
 
