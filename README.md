@@ -8,7 +8,7 @@ Matelda cammina con te dal livello 1 al 10: ti dice cosa fare, la strada e cosa 
 - Ti spiega le cose quando ti servono: la vita, le armi, la fuga, il Maestro.
 - Ti accompagna in quattro quest facili: la fanciulla, i bambini elfi, l'elfa prigioniera e l'unicorno.
 
-È una **prima bozza**: se qualcosa non va, o non si capisce, dillo a **Mei** in gioco o su Discord.
+È una **prima bozza**: se qualcosa non va, o non si capisce, dillo a **Mei** in gioco o sul [Discord](https://tinyurl.com/leudiscord) di LeU.
 
 ## Installazione
 
@@ -43,4 +43,4 @@ Cambi idea quando vuoi, con `guida taci` e `guida racconta`.
 
 ---
 
-Di Mei Mato, per la comunità di Lumen et Umbra.
+Di Mei Mato, per la comunità di Lumen et Umbra. Vieni a trovarci sul [Discord](https://tinyurl.com/leudiscord).
