@@ -1,5 +1,46 @@
 # Versioni
 
+## 2.8.7 - 23 dicembre 2026
+
+- Fame e sete (nel gioco cominciano dopo il livello 15): le prime tre volte Matelda si ferma (a combattimento finito), spiega cosa vuol dire, come si vede in `score` e cosa succede se non mangi e non bevi. Poi chiede se hai da mangiare e da bere, e se manca ti accompagna dal panettiere e/o alla fontana.
+- Nei primi passi, dopo l'equipaggiamento, un passo nuovo alla Fontana della Pace: `versa borraccia fuori` e `riempi borraccia`. Se poi provi `bevi borraccia`, si passa da soli al passo dopo.
+- Alla fontana, dopo aver bevuto, la guida propone di riempire la borraccia.
+- In `guida elenco`, sotto **In città**, anche `guida fontana` e `guida ritorno`.
+- Dal panettiere la guida insegna a comprare: `lista`, poi `compra` con il numero, o `compra 5*1` per prenderne di più. Dopo l'acquisto spiega come si mangia.
+- Se interfaccia e impostazioni sono già a posto, `guida impostazioni` non compare più nell'elenco di `guida` (il comando funziona ancora).
+- In `guida elenco` c'è una parte nuova, **In città**: `guida taberna` (pane e da mangiare), `guida gnosh` (identificare) e `guida fabbro` (riparare) ti accompagnano lì da dove sei, anche senza seguire una quest.
+- Tornando al riflesso senza seguire una quest, niente più pulsanti avanti, indietro e passi: non avevano niente da fare.
+- Fino al livello 10, ogni volta che cambi un pezzo dell'equipaggiamento Matelda confronta il nuovo con il vecchio, anche se hanno lo stesso nome: se era meglio quello di prima lo dice e ti fa vedere come rimetterlo, se sono pari consiglia di farli identificare da Gnosh.
+- In combattimento Matelda propone una mossa alla volta: quando va a segno dice la prossima, se va a vuoto ripropone la stessa, se sei ferito ti fa difendere.
+- Dal Maestro un comando alla volta anche quando torni: prima `impara` per vedere l'elenco, poi `aiuto` per leggere che cosa fa la mossa, infine `impara` con il suo nome.
+- Al primo negozio Matelda spiega chi sono i negozianti e fa guardare la `lista`; solo dopo insegna `compra`, con il nome o con il numero.
+- Se hai lasciato una quest a metà, la guida te lo ricorda quando rientri e quando scrivi `guida`, e ti chiede se riprendere o lasciar perdere. `guida riprendi` funziona ancora, ma non è più nell'elenco dei comandi.
+- Quando la strada la ricava dalla mappa di Mudlet, per esempio tornando al riflesso, Matelda si ferma a ogni porta e a ogni passaggio in cui si entra per nome: guarda se è chiuso, te lo fa aprire e poi ti scrive il resto.
+- Fino al livello 20, se apri o chiudi qualcosa con il comando sbagliato, Matelda ti dice quello giusto e la prima volta ti fa leggere `aiuto comandi: apertura`.
+- Dal livello 10 al 20, davanti a una porta chiusa a chiave, la guida ti insegna a capire da quello che scrive il gioco se si può scassinare o sfondare. Se non lo sai ancora fare, ti porta da chi lo insegna e poi ti riporta alla porta (`guida serrature`). Il maestro ninja gira: per trovarlo ti insegna `where`, e già che c'è `whoz` per i giocatori. La prima volta che lo incontri ti spiega quanto costano le sue lezioni e quali lasciar stare.
+- Dal livello 10 al 20, in `guida elenco`, due zone dove fare esperienza: `guida markam` (Castello Markam) e `guida mandragora` (Villa Mandragora) ti portano fino all'ingresso. A Villa Mandragora ti dice anche chi ha la chiave delle porte chiuse e chi è meglio evitare.
+- Fino al livello 20, anche senza seguire una quest, quando un nemico ti lascia un pezzo di equipaggiamento Matelda te lo fa notare e ti invita a provarlo: se è meglio di quello che porti lo decidi tu.
+- Fino al livello 20, se provi a indossare un oggetto di livello troppo alto, Matelda ti dice di tenerlo per dopo e ti fa rimettere quello di prima. Quando hai più pezzi dello stesso tipo, li chiama con il loro nome preciso (`indossa guardiabraccia-robusto`), così non si sbaglia.
+- Per Gnosh, il fabbro e la Taberna Mercatoris Matelda non propone più `uigo`, che funziona solo se in quel posto ci sei già stato: ti ci porta lei, con la strada scritta passo passo.
+- Nella quest dell'unicorno, se nella scatola il cuneo non c'è più, Matelda ti dice che la quest l'ha già fatta qualcun altro e ti fa scegliere: guardare se la grotta è rimasta aperta, oppure riprovare più tardi e intanto andare avanti. Se la grotta è chiusa lo dice, e passa da sola a quello che viene dopo.
+- In tutte le quest, se il nemico da battere è vivo davanti a te, Matelda ti propone di attaccarlo. Prima scriveva subito il comando per prendere le cose dal cadavere.
+- La quest dell'unicorno comincia da Avariel, l'elfa che ne racconta la storia: Matelda ti porta da lei, e ti fa ascoltare tutto prima di andare a scavare.
+- Dal livello 10 in su, al primo pezzo del set Memorie dell'Avventura Matelda propone di andare da Gnosh a studiarlo. Quando lui ha finito, spiega che cos'è un set e che cosa dà.
+- Chi finisce i primi passi prima del livello 10 sceglie dove fare esperienza: nella foresta degli elfi o a Villa Mandragora. Matelda lo accompagna e gli dice a cosa stare attento.
+- Quando un oggetto vibra e non si lascia indossare, Matelda spiega che hai finito i posti per gli oggetti migliori, quanti ne hai e come liberarne uno.
+- Quando torni in città per andare da Gnosh, [dimmi di più] spiega il ritorno e non Gnosh. Se l'oggetto ce l'hai addosso, Matelda ti ricorda di toglierlo prima.
+- Dal livello 13, al primo pezzo di equipaggiamento trovato, Matelda fa conoscere meglio il comando eq: prima la pagina d'aiuto, poi, se vuoi, quattro prove brevi. Le rivedi con guida equipaggiamento.
+- Le direzioni non partono più da sole: un clic le mette nella riga dove si scrive, e l'Invio lo dai tu. Se la strada ha più pezzi, sono uno per riga.
+- Fino al livello 20, quando cambi un pezzo di equipaggiamento Matelda ti dice se la potenza è salita o scesa, e ti ricorda di farlo identificare da Gnosh.
+- Fino al livello 15, quando il pezzo nuovo è più potente Matelda ti dice che cosa fare del vecchio: donarlo all'Altare o distruggerlo per il residuum.
+- Al livello 15 Matelda ti parla del Cimitero di Alma dovunque sei, anche durante una quest.
+- Al Cimitero di Alma i consigli per combattere arrivano quando scendi sotto la cripta, non più davanti al sarcofago.
+- Dal livello 16 Matelda spiega le sigle accanto ai danni: la prima volta che ne esce una, a fine combattimento, ti rimostra la riga e ti dice che cosa vuol dire. Le rivedi con guida sigle.
+- Fra i pulsanti c'è anche [stop]: Matelda smette, e ti ricorda che con `guida riprendi` si continua da dove eravate rimasti. Adesso vale anche per le visite in città, le zone e il riflesso.
+- Al livello 15 Matelda propone una zona nuova, Il Cimitero di Alma: con `guida cimitero` ti accompagna fino alla cripta. Il modo di scendere lo trovi tu, e lei ti dice come affrontare quello che c'è sotto.
+- Fuori da Alma, nel passo che insegna `ritorno`, il comando si prova dove ti trovi: non serve più andare prima alla Porta Settentrionale.
+- L'elenco di `guida` è più corto: tolti inizio (è già in `guida elenco`), spiega (c'è il pulsante [dimmi di più]), avanti, indietro e riflesso. I comandi funzionano ancora.
+
 ## 2.8.5 - 20 dicembre 2026
 
 - L'elfa prigioniera esce dalla guida per ora: la strada passa da un posto troppo pericoloso per chi comincia. Tornerà fra le quest dal livello 10 al 20.
