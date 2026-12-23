@@ -1,5 +1,12 @@
 # Versioni
 
+## 2.8.9 - 23 dicembre 2026
+
+- La pagina di `guida` è più corta: non elenca più `guida si`, `guida passi`, `guida 5` e `guida stop`, e `guida bambini` resta solo in `guida elenco`. I comandi funzionano ancora.
+- `guida lezioni`: un menu nuovo che raccoglie `guida basi`, `guida finestre`, `guida equipaggiamento` e `guida sigle`.
+- La pagina di `guida` è più ordinata: descrizioni brevi e colonne allineate. `guida aggiorna` ora si vede a ogni livello, e la nota sulle zone che si rinnovano è passata in `guida elenco`.
+- Nella lezione su `eq` c'è anche [continua], per leggere la spiegazione senza provare il comando.
+
 ## 2.8.7 - 23 dicembre 2026
 
 - Fame e sete (nel gioco cominciano dopo il livello 15): le prime tre volte Matelda si ferma (a combattimento finito), spiega cosa vuol dire, come si vede in `score` e cosa succede se non mangi e non bevi. Poi chiede se hai da mangiare e da bere, e se manca ti accompagna dal panettiere e/o alla fontana.
