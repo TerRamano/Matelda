@@ -1,5 +1,39 @@
 # Versioni
 
+## 2.8.11 - 23 dicembre 2026
+
+- Tolta da `guida elenco` la frase sulle zone che si rinnovano solo se sono vuote: non è sempre vero.
+- Dal livello 10, la prima volta che Matelda ti accompagna al Castello Markam o a Villa Mandragora, ti fa provare `helpzone` e spiega quando tornano i nemici. Si rivede con `guida helpzone`, anche da `guida lezioni`.
+- Sigle: `[12r]` accanto a un effetto, per esempio il panico dopo una fuga, è la durata in round. Matelda non la scambia più per una resistenza, e lo dice in `guida sigle`.
+- Dal livello 15, la prima volta che un oggetto si rovina (`si schiaccia`, `si brucia`, `si corrode`...) Matelda spiega cosa è successo, a fine combattimento, fa guardare la percentuale in `equipaggiamento` e chiede se vuoi conoscere Iwaldur, il fabbro. Lo rispiega la prima volta che un oggetto si rompe del tutto.
+- Da Iwaldur: come riparare anche quello che tieni nell'inventario.
+- Dal livello 20 Matelda propone una zona nuova, la foresta delle lucertole: con `guida lucertole` ti accompagna fino all'ingresso, ti dice da quali prede cominciare e ti insegna la tecnica per quelle più forti: colpisci, scappa, riprendi fiato e torna a colpire. Sul collo della statua del serpente ti avvisa di stare attento. La prima volta che arrivi al cespuglio della foresta ti fa notare il passaggio segreto a ovest e come aprirlo. Lo stesso fa con le liane che nascondono la tana degli uomini lucertola.
+- Se muori, Matelda ti propone di tornare al tuo riflesso e ti scrive la strada fino al livello 49, non più solo fino al 20.
+- Prima delle prime impostazioni Matelda ti dice di non preoccuparti: per ora basta accenderle, le spiega più avanti, piano piano.
+- `guida elenco`: dopo il livello 15 non compare più la fanciulla. I bambini elfi e l'unicorno si fermano al 14, perché dal 15 Quivalen non lascia più entrare nella foresta. L'unicorno sparisce anche quando l'hai completato: il premio si prende una volta sola. I comandi funzionano ancora.
+- Quando arrivi al livello 14 e non hai ancora fatto la quest dell'unicorno, Matelda ti avvisa che è l'ultima occasione e si offre di accompagnarti.
+- Dal livello 25 la sfida degli Skexie: con `guida skexie` Matelda ti porta fino ai tre portali e ti spiega come funziona. Poi si fa da parte: la sfida la risolvi tutta tu, e se la vinci ti ringrazia.
+- Nelle quest oltre il livello 20 Matelda non dà più subito la soluzione: prima un indizio, e il resto solo con [dimmi di più].
+- Matelda non ripete più due volte lo stesso passo quando dietro di te c'è una porta chiusa da un lato solo.
+- Dal livello 50 un'altra quest, i Maestri di Benem: con `guida benem` Matelda ti porta dai nove maestri a raccogliere i ricordi, poi alla Torre e nel bosco incantato.
+- Nel primo negozio, dopo `lista`, Matelda ti fa provare `ispeziona`: il negoziante ti dice gratis che cos'è un oggetto e che livello serve, prima di comprarlo.
+- Dal livello 16, dopo il combattimento, Matelda spiega anche la riga `Ti proteggi dall'attacco...`: il numero fra parentesi è il danno che lo scudo ha fermato, non quello che hai preso.
+- Le sigle del combattimento non vengono più spiegate una volta sola: Matelda le ripete fino al livello 49, la stessa al massimo ogni mezz'ora. Se non ti servono più c'è `[non spiegarle più]`, e restano sempre in `guida sigle`.
+- Dal livello 20, a combattimento finito, Matelda spiega anche le lettere fra parentesi quadre nel prompt, quelle della tua classe e quelle degli effetti. Si rivedono con `guida simboli`.
+- Una quest per chi comincia, lasciata a metà, non viene più riproposta quando hai superato il suo livello massimo.
+- Se nello stesso Mudlet entri con un altro personaggio, ognuno ritrova la sua guida e il suo passo.
+- La strada parte anche dall'Altare della Gioia, dal Parco di Alma e dai templi della città.
+- Tolti gli avvisi su barca, volo, scalata e torcia. Quando ti immergi, invece, Matelda ti spiega che il fiato finisce.
+- Dopo una fuga Matelda ti dice di allontanarti solo se qualcuno ti insegue ancora, e torna subito alla strada.
+- Se muori di nuovo senza perdere esperienza, ti dice che il riflesso di prima è svanito.
+- Fame e sete: se mangi, bevi o riparti senza risponderle, Matelda continua da dove eravate.
+- Se i bambini elfi li ha già riportati qualcuno, ti dice quando tornano.
+- `guida maestro`, anche in `guida elenco`: ti porta dal Maestro della tua classe.
+- Dal livello 20 al 35 una zona nuova, la città di Mordilnia: `guida mordilnia`.
+- Dal livello 20 al 30 un'altra zona nuova, il Vulcano: `guida vulcano`.
+- Fino al livello 49 Matelda commenta gli odori, i suoni e i soffi che senti quando una creatura poteva lasciarti un nucleo elementale e non è uscito.
+- Al tuo primo nucleo elementale ti spiega a che cosa serve e come si deposita. Quando lo depositi, ti dice dove rivederlo e come ritirarlo.
+
 ## 2.8.9 - 23 dicembre 2026
 
 - La pagina di `guida` è più corta: non elenca più `guida si`, `guida passi`, `guida 5` e `guida stop`, e `guida bambini` resta solo in `guida elenco`. I comandi funzionano ancora.
