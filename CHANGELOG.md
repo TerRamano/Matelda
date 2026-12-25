@@ -1,5 +1,11 @@
 # Versioni
 
+## 2.8.13 - 25 dicembre 2026
+
+- Dal livello 38 gli strappi dimensionali dell'Accademia Astrale: con `guida strappi` Matelda ti porta davanti alla piattaforma e, prima di farti salire, spiega tutto: livelli, gruppo, tempo, boss, premi e comandi. Dentro ti ricorda `guarda time`, per sapere a che punto sei.
+- Dal livello 5 al 10 una zona nuova, la palude di Warren con la Locanda dell'Elfo Sgozzato: `guida palude`. Matelda avvisa della trappola mortale prima di entrare, e poi ogni volta che ci arrivi vicino.
+- Se muori in una trappola mortale, Matelda non ti propone più di tornare al riflesso: resta dentro la trappola, e moriresti di nuovo.
+
 ## 2.8.11 - 23 dicembre 2026
 
 - Tolta da `guida elenco` la frase sulle zone che si rinnovano solo se sono vuote: non è sempre vero.
