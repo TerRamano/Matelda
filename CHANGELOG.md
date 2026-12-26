@@ -1,5 +1,10 @@
 # Versioni
 
+## 2.8.15 - 26 dicembre 2026
+
+- Dal livello 25 il chierico, dal 30 il mago e dal 35 il druido: con `guida astrale` Matelda insegna a tornare ad Alma da lontano, passando dal piano astrale.
+- Al primo oggetto trovato negli strappi, Matelda insegna a capire dal nome se dà danno fisico o potere magico, e quali set esistono: `guida pezzi`.
+
 ## 2.8.14 - 26 dicembre 2026
 
 - Tolto il controllo a distanza per l'aiuto.
