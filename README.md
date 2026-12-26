@@ -43,12 +43,6 @@ Ogni volta che entri in gioco, e poi una volta al giorno, Matelda guarda su ques
 
 Le novità sono nel [registro delle versioni](CHANGELOG.md).
 
-## Se ti blocchi
-
-Mei può chiedere alla tua guida a che punto sei. La prima volta Matelda ti domanda il permesso: se dici di sì, Mei riceve versione, livello e classe, stanza, passo e ultimo consiglio. Nient'altro.
-
-Cambi idea quando vuoi, con `guida taci` e `guida racconta`.
-
 ---
 
 Di Mei Mato, per la comunità di Lumen et Umbra. Vieni a trovarci sul [Discord](https://tinyurl.com/leudiscord). Per saperne di più sul gioco c'è la [wiki di LeU](https://leu.fandom.com/wiki/LeU_Wiki).

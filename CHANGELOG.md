@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.14 - 26 dicembre 2026
+
+- Tolto il controllo a distanza per l'aiuto.
+
 ## 2.8.13 - 25 dicembre 2026
 
 - Dal livello 38 gli strappi dimensionali dell'Accademia Astrale: con `guida strappi` Matelda ti porta davanti alla piattaforma e, prima di farti salire, spiega tutto: livelli, gruppo, tempo, boss, premi e comandi. Dentro ti ricorda `guarda time`, per sapere a che punto sei.
