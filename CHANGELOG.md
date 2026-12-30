@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.16 - 30 dicembre 2026
+
+- Matelda spiega molto meglio le lettere del prompt, per tutte le classi: come salgono, come si usano, e con esempi presi dal tuo combattimento.
+
 ## 2.8.15 - 26 dicembre 2026
 
 - Dal livello 25 il chierico, dal 30 il mago e dal 35 il druido: con `guida astrale` Matelda insegna a tornare ad Alma da lontano, passando dal piano astrale.
