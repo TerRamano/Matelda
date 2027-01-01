@@ -1,5 +1,19 @@
 # Versioni
 
+## 2.8.17 - 1 gennaio 2027
+
+- All'inizio Matelda chiede una volta sola se mettere lei le impostazioni consigliate, poi parte subito con la guida. Le spiegazioni lunghe sono in `guida basi` e `guida finestre`.
+- La guida è divisa in capitoli: «Capitolo 1 di 6, L'Accademia».
+- Per i primi livelli ci sono più posti dove cacciare: se uno è vuoto, Matelda ti porta al successivo (Balconata, laghetto del parco, grotte sotto il Foro, Anfiteatro, strade di Alma).
+- «Le prime vittorie» è in due puntate: la lezione dal Maestro arriva prima.
+- Ladro: Matelda fa pugnalare solo quando sei davvero nascosto.
+- Mosse dei livelli 8-10: Matelda propone evasione, avvelena le armi e rinnovamento, e avvisa che spaccaterra, ventaglio di lame e atto eroico toccano tutte le creature della stanza.
+- Alla locanda, se non ti fanno affittare, Matelda ti dice cosa posare.
+- Se resti fermo su un passo, dopo un po' Matelda ti chiede se serve una mano.
+- Chi torna dopo tanto, dal livello 10, trova l'offerta di un ripasso. Lezione nuova: `guida titoli`.
+- Matelda trova la strada per Alma anche dalla Contea.
+- Corretti vari difetti: la chiave del goblin già presa da altri, il cappuccio all'Altare, la sosta dal Maestro al livello nuovo, le lettere del prompt uguali in due parentesi.
+
 ## 2.8.16 - 30 dicembre 2026
 
 - Matelda spiega molto meglio le lettere del prompt, per tutte le classi: come salgono, come si usano, e con esempi presi dal tuo combattimento.
