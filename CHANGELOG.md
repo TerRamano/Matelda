@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.18 - 1 gennaio 2027
+
+- `guida lezioni` è divisa in gruppi, e ci trovi anche il fabbro, il ritorno, le serrature, il sentiero astrale e gli strappi.
+
 ## 2.8.17 - 1 gennaio 2027
 
 - All'inizio Matelda chiede una volta sola se mettere lei le impostazioni consigliate, poi parte subito con la guida. Le spiegazioni lunghe sono in `guida basi` e `guida finestre`.
