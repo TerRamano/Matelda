@@ -1,5 +1,9 @@
 # Versioni
 
+## 2.8.19 - 2 gennaio 2027
+
+- Dal livello 10, se nella tua riga in fondo allo schermo c'è ancora Mv, Matelda ti propone di toglierlo: `guida impostazioni`. Se la riga te la sei fatta tu, salta e non te lo chiede più.
+
 ## 2.8.18 - 1 gennaio 2027
 
 - `guida lezioni` è divisa in gruppi, e ci trovi anche il fabbro, il ritorno, le serrature, il sentiero astrale e gli strappi.
